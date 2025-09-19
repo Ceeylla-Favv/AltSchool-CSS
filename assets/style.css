@@ -1,9 +1,8 @@
-/* General page setup */
 body {
    font-family: 'Roboto Mono', monospace;
   margin: 0;
   padding: 0;
-  background: #f0f8ff; /* light blue background */
+  background: #f0f8ff;
   color: #333;
 }
 
@@ -15,12 +14,11 @@ body {
   margin: 0 auto;
 }
 
-/* Top Section */
 .profile-section {
   display: grid;
   grid-template-columns: 180px 1fr;
   align-items: center;
-  background: #e0f2ff; /* softer light blue */
+  background: #e0f2ff;
   border: 2px solid #444;
   border-radius: 15px;
   padding: 20px;
@@ -54,7 +52,7 @@ body {
   font-size: 16px;
 }
 
-/* Bottom Section */
+
 .bottom-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -75,14 +73,14 @@ body {
   font-weight: 600;
 }
 
-/* Hover Effects */
+
 .box:hover,
 .profile-section:hover {
   transform: translateY(-5px);
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
-/* Responsiveness */
+
 @media (max-width: 700px) {
   .profile-section {
     grid-template-columns: 1fr;
